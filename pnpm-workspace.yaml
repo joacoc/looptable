@@ -1,3 +1,6 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+
 allowBuilds:
-  # esbuild works without its install script (it ships prebuilt binaries).
   esbuild: false

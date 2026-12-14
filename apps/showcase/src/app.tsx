@@ -6,7 +6,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from '../../src'
+} from 'looptable'
 import {
   INITIAL_RELEASES,
   TRANSACTION_COLUMNS,

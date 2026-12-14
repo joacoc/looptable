@@ -1,0 +1,8 @@
+Looptable
+Copyright 2026
+
+This product includes software derived from @pierre/diffs
+(https://github.com/pierrecomputer/pierre),
+Copyright 2025 Pierre Computer Company,
+licensed under the Apache License, Version 2.0.
+Derived virtual-scrolling code has been modified and adapted for tables.

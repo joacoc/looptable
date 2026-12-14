@@ -154,7 +154,7 @@ describe('showcase visual snapshots', () => {
 
   beforeAll(async () => {
     server = await createServer({
-      root: path.resolve(__dirname, '../../showcase'),
+      root: path.resolve(__dirname, '../../../../apps/showcase'),
       server: { port: 0 },
       logLevel: 'silent',
     })

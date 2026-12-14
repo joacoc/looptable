@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "looptable": ["../../packages/looptable/src/index.ts"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["dist"]
+}

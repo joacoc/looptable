@@ -1,6 +1,7 @@
 node_modules/
 dist/
-bench/dist/
-bench/results/
-showcase/dist/
-test/visual/__snapshots__/*.actual.png
+packages/*/dist/
+packages/*/benchmarks/dist/
+packages/*/benchmarks/results/
+packages/*/tests/visual/__snapshots__/*.actual.png
+apps/*/dist/
