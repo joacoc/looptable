@@ -1,6 +1,6 @@
 # Looptable
 
-Open source React flicker-free scrolling data tables.
+**Open source React flicker-free scrolling data tables.**</br>
 Fast, stylable, and resizable.
 
 ## Install
