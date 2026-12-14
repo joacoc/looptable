@@ -48,3 +48,4 @@ export function UsersTable({ users }) {
 ```
 
 [Guide](packages/looptable/README.md)
+[Showcase](https://showcase-ten-iota.vercel.app)
